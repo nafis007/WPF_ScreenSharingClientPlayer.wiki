@@ -6,18 +6,21 @@ CODEC : MjpegProcessor
 
 # DisplayForm
 
-This is a very simple form application. It has a picture box, a text field and a play button.
+This is a very simple form application. It has an Image box, a text field and a play button.
 
 **private void playSharedScreen() :**
 
-This initializes an MjpegDecoder objec. It parses the stream from the URL given in the text field and calls the FrameReady function. 
+This initializes an MjpegDecoder object. It parses the stream from the URL given in the text field and calls the FrameReady function. 
 
 **private void mjpeg_FrameReady(object sender, FrameReadyEventArgs e) :**
 
-This takes the images from the picture box.
+This takes the images from the Image box.
 
 <br>
 
 # Running this project :
-First we need to follow the procedures described here : [First follow these steps](https://github.com/nafis007/RTA-Desktop-Screen-Sharing/wiki)
-Then we just need to start the solution of this project and paste the server URL in the text box and hit the play button.
+Firstly, we need to follow the procedures described here : [First follow these steps](https://github.com/nafis007/RTA-Desktop-Screen-Sharing/wiki)
+
+Then we just need to start the solution of this project and paste the server URL(with port number) in the text box and hit the play button.
+
+The Server's Screen should be displayed now.
